@@ -51,7 +51,7 @@ compositor = SubResource("Compositor_noarx")
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=344972717]
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=310774597]
-collision_mask = 0
+collision_mask = 7
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=83892175]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09727287, 0, -0.17024422)
@@ -61,7 +61,7 @@ shape = SubResource("BoxShape3D_noarx")
 transform = Transform3D(105.563354, 0, 0, 0, 1.0000008, 0, 0, 0, 51.168705, 0, 0, 0)
 mesh = SubResource("BoxMesh_noarx")
 
-[node name="TestBone1" parent="." unique_id=1951507649 instance=ExtResource("2_noarx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 11.981464, 0)
-
 [node name="HUD" type="CanvasLayer" parent="." unique_id=1207669378]
+
+[node name="TestBone1" parent="." unique_id=1951507649 instance=ExtResource("2_noarx")]
+transform = Transform3D(-0.99999994, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -0.99999994, -1.3357201, 0.5, -1.62924)
