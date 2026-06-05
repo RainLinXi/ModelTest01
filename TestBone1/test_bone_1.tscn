@@ -367,11 +367,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.64006174, 3.1836188, 2.690
 [node name="PhysicalBoneSimulator3D" type="PhysicalBoneSimulator3D" parent="Skeleton3D" unique_id=929338080]
 
 [node name="Physical Bone DEF-HIP" type="PhysicalBone3D" parent="Skeleton3D/PhysicalBoneSimulator3D" unique_id=370954230]
-transform = Transform3D(1, 7.450581e-09, 0, 0, 0, -1, -7.450581e-09, 1, 0, 0, 3.1840653, 0)
+transform = Transform3D(1, 7.560942e-09, 5.8756485e-12, 6.397396e-12, -6.900564e-05, -1, -7.560942e-09, 1, -6.900564e-05, 5.595444e-12, 3.1853404, 7.1276545e-06)
 collision_layer = 2
 collision_mask = 3
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.26453972)
-body_offset = Transform3D(0.99999994, 7.450581e-09, 0, 0, 0, -1, -7.450581e-09, 0.99999994, 0, 0, 0.26453972, 0)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.242075e-12, 1.1215059e-05, 0.26581478)
+body_offset = Transform3D(0.99999994, 7.560942e-09, 5.875647e-12, 6.397395e-12, -6.900563e-05, -1, -7.560942e-09, 0.99999994, -6.9005626e-05, 5.5954442e-12, 0.26581478, 7.127655e-06)
 linear_damp = 0.4
 angular_damp = 0.8
 bone_name = "DEF-HIP"
@@ -381,120 +381,144 @@ transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0.0034637451, 0.0012512207, 
 shape = SubResource("BoxShape3D_4gkv8")
 
 [node name="Physical Bone DEF-SPINE" type="PhysicalBone3D" parent="Skeleton3D/PhysicalBoneSimulator3D" unique_id=528858483]
-transform = Transform3D(1, 7.450588e-09, 0, 0, 0, -1, -7.450588e-09, 1, 0, 0, 3.7902403, 0)
+transform = Transform3D(1, -2.8399103e-07, 8.120017e-06, 8.119999e-06, -6.621167e-05, -1, 2.8452865e-07, 1, -6.621167e-05, 3.8079006e-06, 3.7911987, -6.7928886e-05)
 collision_layer = 2
 collision_mask = 3
 joint_type = 1
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.3416352)
-body_offset = Transform3D(1, -2.3096791e-07, 0, 0, 0, -1.0000001, 2.3096791e-07, 1, 0, 0, 0.34163523, 0)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.589741e-06, 9.061259e-05, 0.34259364)
+body_offset = Transform3D(1, -5.2240955e-07, 8.120032e-06, 8.119999e-06, -6.621167e-05, -1.0000001, 5.229472e-07, 1, -6.6211665e-05, 3.807917e-06, 0.34259367, -6.792889e-05)
 linear_damp = 0.4
 angular_damp = 0.8
 bone_name = "DEF-SPINE"
+joint_constraints/bias = 0.3
+joint_constraints/damping = 1.0
+joint_constraints/impulse_clamp = 0.0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Skeleton3D/PhysicalBoneSimulator3D/Physical Bone DEF-SPINE" unique_id=2129323899]
 transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0.0019989018, -0.0023193362, -0.00090026855)
 shape = SubResource("BoxShape3D_em8le")
 
 [node name="Physical Bone DEF-CHEST" type="PhysicalBone3D" parent="Skeleton3D/PhysicalBoneSimulator3D" unique_id=1736623170]
-transform = Transform3D(1, -1.1362134e-06, 0, 0, 0, -1, 1.1362134e-06, 1, 0, 0, 4.634263, 0)
+transform = Transform3D(1, -1.1043899e-06, 3.6324604e-06, 3.6324022e-06, -5.2759646e-05, -1, 1.1045815e-06, 1, -5.2759642e-05, -7.1416803e-06, 4.6434975, -0.00014402361)
 collision_layer = 2
 collision_mask = 3
 joint_type = 1
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.50238746)
-body_offset = Transform3D(1, -1.1362134e-06, 0, 0, 0, -1.0000001, 1.1362134e-06, 1, 0, 0, 0.5023875, 0)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.2834234e-06, 0.00017101661, 0.5116219)
+body_offset = Transform3D(1, -1.1043899e-06, 3.6324602e-06, 3.6324022e-06, -5.2759646e-05, -1.0000001, 1.1045815e-06, 1, -5.275964e-05, -7.1416807e-06, 0.51162195, -0.00014402362)
 linear_damp = 0.4
 angular_damp = 0.8
 bone_name = "DEF-CHEST"
+joint_constraints/bias = 0.3
+joint_constraints/damping = 1.0
+joint_constraints/impulse_clamp = 0.0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Skeleton3D/PhysicalBoneSimulator3D/Physical Bone DEF-CHEST" unique_id=273774429]
 transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0.0043945313, -0.00289917, -0.042541504)
 shape = SubResource("BoxShape3D_i242l")
 
 [node name="Physical Bone DEF-THIGH_L" type="PhysicalBone3D" parent="Skeleton3D/PhysicalBoneSimulator3D" unique_id=1379965535]
-transform = Transform3D(-0.99998695, -1.6171225e-05, 0.005108153, 0.005108178, -0.003630852, 0.9999804, 2.3760408e-06, 0.99999344, 0.0036308873, 0.60067666, 2.0859387, -0.002230081)
+transform = Transform3D(-0.99998695, -1.0389002e-05, 0.0051151086, 0.005115116, -0.003233382, 0.9999817, 6.15029e-06, 0.9999948, 0.0032333927, 0.590383, 2.0859306, -0.0023884678)
 collision_layer = 2
 collision_mask = 3
 joint_type = 1
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0008755044, -0.00023013458, 0.6775743)
-body_offset = Transform3D(0.9999999, 2.6310013e-06, -3.7339207e-05, -3.7339116e-05, 1.2361212e-05, -0.9999999, -2.630542e-06, 0.99999994, 1.2361677e-05, 0.000900805, 0.67757416, 0.00022175629)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.011164277, 0.00019745508, 0.6776355)
+body_offset = Transform3D(0.9999999, -1.1356351e-06, -4.4290242e-05, -4.429066e-05, -0.00038513518, -0.99999976, 1.1185771e-06, 0.9999999, -0.00038513495, 0.011194289, 0.67763495, 6.353855e-05)
 linear_damp = 0.4
 angular_damp = 0.8
 bone_name = "DEF-THIGH.L"
+joint_constraints/bias = 0.3
+joint_constraints/damping = 1.0
+joint_constraints/impulse_clamp = 0.0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Skeleton3D/PhysicalBoneSimulator3D/Physical Bone DEF-THIGH_L" unique_id=1065102216]
 transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
 shape = SubResource("CapsuleShape3D_f8qap")
 
 [node name="Physical Bone DEF-SHINE_L" type="PhysicalBone3D" parent="Skeleton3D/PhysicalBoneSimulator3D" unique_id=2053115206]
-transform = Transform3D(-0.9999871, -1.6245913e-05, 0.0050729, 0.0050729257, -0.0036190776, 0.99998057, 2.1136225e-06, 0.99999344, 0.0036191135, 0.5901454, 0.7485333, -0.007069209)
+transform = Transform3D(-0.99998707, -1.1769412e-05, 0.005087341, 0.0050873505, -0.0035864466, 0.9999806, 6.4762935e-06, 0.99999356, 0.00358646, 0.5868025, 0.75207007, -0.011397264)
 collision_layer = 2
 collision_mask = 3
 joint_type = 1
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.004648765, -0.00022261239, 0.6680695)
-body_offset = Transform3D(1, 2.9423004e-06, -2.1104167e-06, -2.1108908e-06, 5.8603473e-07, -1, -2.9422986e-06, 1, 5.8626756e-07, 0.0046501756, 0.6680695, 0.00022220705)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.007999978, 0.0041398946, 0.6645654)
+body_offset = Transform3D(1, -1.3686754e-06, -1.6552138e-05, -1.6551932e-05, -3.20673e-05, -1, 1.3681461e-06, 1, -3.2067066e-05, 0.0080109835, 0.6645654, -0.004118573)
 linear_damp = 0.4
 angular_damp = 0.8
 bone_name = "DEF-SHINE.L"
+joint_constraints/bias = 0.3
+joint_constraints/damping = 1.0
+joint_constraints/impulse_clamp = 0.0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Skeleton3D/PhysicalBoneSimulator3D/Physical Bone DEF-SHINE_L" unique_id=1845081614]
 transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
 shape = SubResource("CapsuleShape3D_cyuiy")
 
 [node name="Physical Bone DEF-FOOT_L" type="PhysicalBone3D" parent="Skeleton3D/PhysicalBoneSimulator3D" unique_id=641078684]
-transform = Transform3D(-0.9999872, 0.005069882, 5.2729563e-05, 0.005070147, 0.9999126, 0.012215117, 9.204233e-06, 0.012215228, -0.99992543, 0.5946467, 0.08330404, 0.36113295)
+transform = Transform3D(-0.9999871, 0.0050758193, 5.2883257e-05, 0.005076086, 0.99991214, 0.012251095, 9.305732e-06, 0.012251206, -0.99992496, 0.5659601, 0.08559814, 0.35393846)
 collision_layer = 2
 collision_mask = 3
 joint_type = 1
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.003220925, -5.786045e-05, 0.37084225)
-body_offset = Transform3D(1, 7.5567834e-07, 4.314684e-06, 4.314673e-06, 1.33458525e-05, -1, -7.5647955e-07, 1, 1.3344921e-05, -0.0032225251, 0.37084225, 5.2914023e-05)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.025476854, -0.002131377, 0.36362174)
+body_offset = Transform3D(1, -5.184583e-06, 4.3434193e-06, 4.3436876e-06, 4.932657e-05, -1, 5.1842685e-06, 1, 4.9325638e-05, 0.025475264, 0.36362195, 0.0021135733)
 linear_damp = 0.4
 angular_damp = 0.8
 bone_name = "DEF-FOOT.L"
+joint_constraints/bias = 0.3
+joint_constraints/damping = 1.0
+joint_constraints/impulse_clamp = 0.0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Skeleton3D/PhysicalBoneSimulator3D/Physical Bone DEF-FOOT_L" unique_id=1572137429]
 transform = Transform3D(1, -1.8189894e-12, 1.0922463e-10, 1.04321884e-10, 0, 1, 5.068159e-10, -1, 1.8253922e-07, -4.7683716e-07, 0.061132573, 0.14392093)
 shape = SubResource("BoxShape3D_pkcw0")
 
 [node name="Physical Bone DEF-THIGH_R" type="PhysicalBone3D" parent="Skeleton3D/PhysicalBoneSimulator3D" unique_id=979575702]
-transform = Transform3D(-0.9999977, 8.838456e-06, -0.00217347, -0.0021734869, -0.005075724, 0.9999848, -2.1936123e-06, 0.9999871, 0.0050757313, -0.6025181, 2.0914292, -0.0034637833)
+transform = Transform3D(-0.9999977, 9.358351e-06, -0.00217405, -0.002174069, -0.005301977, 0.99998367, -2.1685653e-06, 0.99998593, 0.0053019854, -0.5808724, 2.0948617, -0.003245394)
 collision_layer = 2
 collision_mask = 3
 joint_type = 1
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0010344824, 5.2471234e-05, 0.6720795)
-body_offset = Transform3D(1.0000001, 2.7086714e-06, -2.5485988e-06, -2.5483716e-06, 9.770971e-06, -1.0000001, -2.7086458e-06, 1, 9.7700395e-06, -0.0010327697, 0.67207956, -5.9034675e-05)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.022687199, -0.0002999814, 0.6686929)
+body_offset = Transform3D(1.0000001, 2.6811158e-06, -1.9659233e-06, -1.966422e-06, 0.00023602787, -1.0000001, -2.6806504e-06, 1, 0.00023602787, -0.022685885, 0.66869307, 0.00014221203)
 linear_damp = 0.4
 angular_damp = 0.8
 bone_name = "DEF-THIGH.R"
+joint_constraints/bias = 0.3
+joint_constraints/damping = 1.0
+joint_constraints/impulse_clamp = 0.0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Skeleton3D/PhysicalBoneSimulator3D/Physical Bone DEF-THIGH_R" unique_id=1476887820]
 transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
 shape = SubResource("CapsuleShape3D_nyotv")
 
 [node name="Physical Bone DEF-SHINE_R" type="PhysicalBone3D" parent="Skeleton3D/PhysicalBoneSimulator3D" unique_id=1255574761]
-transform = Transform3D(-0.9999977, 3.0286906e-06, -0.0021665369, -0.0021665227, -0.005262925, 0.9999838, -8.373679e-06, 0.9999862, 0.005262919, -0.5950564, 0.7510894, -0.010181431)
+transform = Transform3D(-0.9999976, 3.7380337e-06, -0.0021775535, -0.002177542, -0.0053672493, 0.99998325, -7.9495e-06, 0.99998564, 0.005367245, -0.5809494, 0.75450176, -0.009489794)
 collision_layer = 2
 collision_mask = 3
 joint_type = 1
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0055841054, -0.00014460643, 0.6654943)
-body_offset = Transform3D(1.0000001, 8.748875e-06, -9.469844e-06, -9.471482e-06, 0.00019695936, -1, -8.747007e-06, 0.99999994, 0.00019695843, -0.0055778027, 0.66549444, 1.3580546e-05)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.019691164, -0.0008874022, 0.66210914)
+body_offset = Transform3D(1.0000001, 8.266547e-06, 1.5482103e-06, 1.5460105e-06, 0.0003012861, -1, -8.2670085e-06, 0.99999994, 0.0003012861, -0.019692183, 0.6621093, 0.0006880807)
 linear_damp = 0.4
 angular_damp = 0.8
 bone_name = "DEF-SHINE.R"
+joint_constraints/bias = 0.3
+joint_constraints/damping = 1.0
+joint_constraints/impulse_clamp = 0.0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Skeleton3D/PhysicalBoneSimulator3D/Physical Bone DEF-SHINE_R" unique_id=687643220]
 transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0, 0)
 shape = SubResource("CapsuleShape3D_p5xtn")
 
 [node name="Physical Bone DEF-FOOT_R" type="PhysicalBone3D" parent="Skeleton3D/PhysicalBoneSimulator3D" unique_id=1170220397]
-transform = Transform3D(-0.9999976, -0.0021788317, -4.2558742e-05, -0.0021792096, 0.99990433, 0.013662201, 1.2787032e-05, 0.013662263, -0.99990666, -0.6014542, 0.08277344, 0.35722715)
+transform = Transform3D(-0.9999976, -0.0021818345, -4.260265e-05, -0.0021822117, 0.99990565, 0.013563091, 1.30062035e-05, 0.0135631515, -0.99990803, -0.59037346, 0.08332366, 0.3574506)
 collision_layer = 2
 collision_mask = 3
 joint_type = 1
-joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0022789743, -6.3029176e-05, 0.37081617)
-body_offset = Transform3D(1.0000001, 2.8510003e-06, 1.2352973e-05, 1.2352941e-05, 1.3052486e-05, -1, -2.8517707e-06, 1.0000002, 1.305528e-05, 0.002274394, 0.3708162, 5.8181584e-05)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.008802803, -0.0005552996, 0.37103266)
+body_offset = Transform3D(1.0000001, 5.8509677e-06, 1.2612562e-05, 1.261307e-05, -8.606911e-05, -1, -5.850665e-06, 1.0000001, -8.606631e-05, -0.00880748, 0.37103248, 0.00058728456)
 linear_damp = 0.4
 angular_damp = 0.8
 bone_name = "DEF-FOOT.R"
+joint_constraints/bias = 0.3
+joint_constraints/damping = 1.0
+joint_constraints/impulse_clamp = 0.0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Skeleton3D/PhysicalBoneSimulator3D/Physical Bone DEF-FOOT_R" unique_id=1341032616]
 transform = Transform3D(0.9999932, -3.3452352e-10, 2.2761565e-08, -2.031706e-08, -1.2665987e-07, 0.9999932, 1.6603963e-10, -0.9999931, -2.1792948e-07, -4.7683716e-07, 0.061132573, 0.14392093)

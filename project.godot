@@ -19,11 +19,15 @@ config/icon="res://icon.svg"
 
 
 
-_mcp_game_helper="*res://addons/godot_ai/runtime/game_helper.gd"
+
+
+
+
+
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/godot_ai/plugin.cfg", "res://addons/imjp94.yafsm/plugin.cfg")
+enabled=PackedStringArray("res://addons/imjp94.yafsm/plugin.cfg")
 
 [input]
 
