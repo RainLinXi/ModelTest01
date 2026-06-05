@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://di2lbr0usw2gf"]
+
+[ext_resource type="PackedScene" uid="uid://be6h4npcrgpvq" path="res://tifa1/tifa.glb" id="1_32ehd"]
+
+[node name="tifa" unique_id=1020773994 instance=ExtResource("1_32ehd")]
+
+[node name="FABRIK3D" type="FABRIK3D" parent="骨架/Skeleton3D" parent_id_path=PackedInt32Array(1710244883) index="1" unique_id=1171286784]
+angular_delta_limit = 1.5707963267948966
+deterministic = true
+setting_count = 2
+settings/0/target_node = NodePath("../Marker3D_LeftFoot2")
+settings/1/target_node = NodePath("../Marker3D_LeftFoot")
+settings/0/root_bone_name = "DEF-THIGH.L"
+settings/0/root_bone = 55
+settings/0/end_bone_name = "DEF-SHINE.L"
+settings/0/end_bone = 56
+settings/0/extend_end_bone = false
+settings/0/joint_count = 2
+settings/1/root_bone_name = "DEF-THIGH.L"
+settings/1/root_bone = 55
+settings/1/end_bone_name = "DEF-FOOT.L"
+settings/1/end_bone = 57
+settings/1/extend_end_bone = false
+settings/1/joint_count = 3
+settings/0/joints/0/rotation_axis = 3
+settings/0/joints/0/limitation = null
+settings/0/joints/1/rotation_axis = 3
+settings/0/joints/1/limitation = null
+settings/1/joints/0/rotation_axis = 3
+settings/1/joints/0/limitation = null
+settings/1/joints/1/rotation_axis = 3
+settings/1/joints/1/limitation = null
+settings/1/joints/2/rotation_axis = 3
+settings/1/joints/2/limitation = null
+
+[node name="Marker3D_LeftFoot" type="Marker3D" parent="骨架/Skeleton3D" parent_id_path=PackedInt32Array(1710244883) index="2" unique_id=1871713469]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.056540534, 0.03986886, -0.019472182)
+
+[node name="Marker3D_LeftFoot2" type="Marker3D" parent="骨架/Skeleton3D" parent_id_path=PackedInt32Array(1710244883) index="3" unique_id=1399505317]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0774166, 1.1576352, 0.6420598)
+
+[node name="Marker3D_LeftFootTarget" type="Marker3D" parent="骨架/Skeleton3D" parent_id_path=PackedInt32Array(1710244883) index="4" unique_id=1104215604]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11308107, 0.52102864, 0.54618317)
+
+[node name="Marker3D_LeftFootBase" type="Marker3D" parent="骨架/Skeleton3D" parent_id_path=PackedInt32Array(1710244883) index="5" unique_id=821203768]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.056540534, 0.03986886, -0.019472182)

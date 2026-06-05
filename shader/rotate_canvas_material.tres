@@ -1,0 +1,7 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dex81keaer7gh"]
+
+[ext_resource type="Shader" uid="uid://ckjuyegg0ulg" path="res://shader/rotate_clockwise.gdshader" id="1_n6b50"]
+
+[resource]
+shader = ExtResource("1_n6b50")
+shader_parameter/speed = 1.0

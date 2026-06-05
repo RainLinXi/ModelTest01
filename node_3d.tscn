@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://dwmbwxiql3d2m"]
+
+[ext_resource type="Shader" uid="uid://rubrq4tht1cw" path="res://node_3d.tres" id="1_a202f"]
+[ext_resource type="PackedScene" uid="uid://dg8hc18beswsm" path="res://TestBone1/test_bone_1.tscn" id="2_noarx"]
+
+[sub_resource type="Gradient" id="Gradient_noarx"]
+offsets = PackedFloat32Array(0.60262007, 0.70742357, 0.83842796, 0.9213974)
+colors = PackedColorArray(0.17600003, 0.34239984, 0.8, 1, 0.431476, 0.5462846, 0.86200875, 1, 0.70993674, 0.7685126, 0.9295963, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_a0tk4"]
+noise_type = 3
+frequency = 0.0061
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_r3fl7"]
+noise = SubResource("FastNoiseLite_a0tk4")
+color_ramp = SubResource("Gradient_noarx")
+seamless = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_jka67"]
+shader = ExtResource("1_a202f")
+shader_parameter/Texture2DParameter = SubResource("NoiseTexture2D_r3fl7")
+
+[sub_resource type="Sky" id="Sky_i5arm"]
+sky_material = SubResource("ShaderMaterial_jka67")
+
+[sub_resource type="Environment" id="Environment_4xowi"]
+background_mode = 2
+background_color = Color(0.27450982, 0.37254903, 0.47843137, 1)
+sky = SubResource("Sky_i5arm")
+ambient_light_color = Color(0.8592803, 0.80290854, 0.80067885, 1)
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_a202f"]
+
+[sub_resource type="Compositor" id="Compositor_noarx"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_noarx"]
+size = Vector3(101.92346, 1, 49.990646)
+
+[sub_resource type="BoxMesh" id="BoxMesh_noarx"]
+
+[node name="Node3D" type="Node3D" unique_id=580811767]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=390619659]
+transform = Transform3D(-0.019389411, -0.999812, -5.449426e-09, -0.58678496, 0.011379544, 0.8096627, -0.8095107, 0.01569889, -0.58689535, 0, 3.2769122, 0)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1500396099]
+environment = SubResource("Environment_4xowi")
+camera_attributes = SubResource("CameraAttributesPractical_a202f")
+compositor = SubResource("Compositor_noarx")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=344972717]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=310774597]
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=83892175]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09727287, 0, -0.17024422)
+shape = SubResource("BoxShape3D_noarx")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=1422113096]
+transform = Transform3D(105.563354, 0, 0, 0, 1.0000008, 0, 0, 0, 51.168705, 0, 0, 0)
+mesh = SubResource("BoxMesh_noarx")
+
+[node name="TestBone1" parent="." unique_id=1951507649 instance=ExtResource("2_noarx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 11.981464, 0)
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1207669378]
