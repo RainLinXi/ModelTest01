@@ -2,6 +2,7 @@
 
 [ext_resource type="Shader" uid="uid://rubrq4tht1cw" path="res://node_3d.tres" id="1_a202f"]
 [ext_resource type="PackedScene" uid="uid://dg8hc18beswsm" path="res://TestBone1/test_bone_1.tscn" id="2_noarx"]
+[ext_resource type="PackedScene" uid="uid://ckwjr5w80oq73" path="res://UI/game_ui.tscn" id="3_a0tk4"]
 
 [sub_resource type="Gradient" id="Gradient_noarx"]
 offsets = PackedFloat32Array(0.60262007, 0.70742357, 0.83842796, 0.9213974)
@@ -61,7 +62,7 @@ shape = SubResource("BoxShape3D_noarx")
 transform = Transform3D(105.563354, 0, 0, 0, 1.0000008, 0, 0, 0, 51.168705, 0, 0, 0)
 mesh = SubResource("BoxMesh_noarx")
 
-[node name="HUD" type="CanvasLayer" parent="." unique_id=1207669378]
-
 [node name="TestBone1" parent="." unique_id=1951507649 instance=ExtResource("2_noarx")]
 transform = Transform3D(-0.99999994, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -0.99999994, -1.3357201, 0.5, -1.62924)
+
+[node name="GameUi" parent="." unique_id=1352065337 instance=ExtResource("3_a0tk4")]
