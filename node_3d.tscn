@@ -2,7 +2,7 @@
 
 [ext_resource type="Shader" uid="uid://rubrq4tht1cw" path="res://node_3d.tres" id="1_a202f"]
 [ext_resource type="PackedScene" uid="uid://dg8hc18beswsm" path="res://TestBone1/test_bone_1.tscn" id="2_noarx"]
-[ext_resource type="PackedScene" uid="uid://ckwjr5w80oq73" path="res://UI/game_ui.tscn" id="3_a0tk4"]
+[ext_resource type="Script" uid="uid://bpf8rvu1c4ulr" path="res://scripts/BeatManager/beat_ui.gd" id="3_a0tk4"]
 
 [sub_resource type="Gradient" id="Gradient_noarx"]
 offsets = PackedFloat32Array(0.60262007, 0.70742357, 0.83842796, 0.9213974)
@@ -35,9 +35,13 @@ ambient_light_color = Color(0.8592803, 0.80290854, 0.80067885, 1)
 [sub_resource type="Compositor" id="Compositor_noarx"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_noarx"]
-size = Vector3(101.92346, 1, 49.990646)
+size = Vector3(101.92346, 1, 536.3282)
 
 [sub_resource type="BoxMesh" id="BoxMesh_noarx"]
+size = Vector3(1, 1, 10)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_a0tk4"]
+height = 10.0
 
 [node name="Node3D" type="Node3D" unique_id=580811767]
 
@@ -55,7 +59,7 @@ compositor = SubResource("Compositor_noarx")
 collision_mask = 7
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=83892175]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09727287, 0, -0.17024422)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09727287, 0, -5.220192)
 shape = SubResource("BoxShape3D_noarx")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=1422113096]
@@ -63,6 +67,71 @@ transform = Transform3D(105.563354, 0, 0, 0, 1.0000008, 0, 0, 0, 51.168705, 0, 0
 mesh = SubResource("BoxMesh_noarx")
 
 [node name="TestBone1" parent="." unique_id=1951507649 instance=ExtResource("2_noarx")]
-transform = Transform3D(-0.99999994, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -0.99999994, -1.3357201, 0.5, -1.62924)
+transform = Transform3D(-0.99999994, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -0.99999994, -1.3357201, 0.5, 225.49828)
 
-[node name="GameUi" parent="." unique_id=1352065337 instance=ExtResource("3_a0tk4")]
+[node name="Node2D" type="Node2D" parent="." unique_id=1914956435]
+script = ExtResource("3_a0tk4")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1769668234]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54.688454, 5.150472, 239.29808)
+mesh = SubResource("CylinderMesh_a0tk4")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=33481502]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54.688454, 5.150472, 225.19836)
+mesh = SubResource("CylinderMesh_a0tk4")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="." unique_id=2123068524]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54.688454, 5.150472, 211.21504)
+mesh = SubResource("CylinderMesh_a0tk4")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="." unique_id=1257790668]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54.688454, 5.150472, 197.11533)
+mesh = SubResource("CylinderMesh_a0tk4")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="." unique_id=711295389]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54.688454, 5.150472, 183.10774)
+mesh = SubResource("CylinderMesh_a0tk4")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="." unique_id=567105789]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54.688454, 5.150472, 169.00803)
+mesh = SubResource("CylinderMesh_a0tk4")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="." unique_id=1790856885]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54.688454, 5.150472, 155.0247)
+mesh = SubResource("CylinderMesh_a0tk4")
+
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="." unique_id=1189478751]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54.688454, 5.150472, 140.92499)
+mesh = SubResource("CylinderMesh_a0tk4")
+
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="." unique_id=1107551936]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54.688454, 5.150472, 127.88719)
+mesh = SubResource("CylinderMesh_a0tk4")
+
+[node name="MeshInstance3D10" type="MeshInstance3D" parent="." unique_id=1391177756]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54.688454, 5.150472, 113.787476)
+mesh = SubResource("CylinderMesh_a0tk4")
+
+[node name="MeshInstance3D11" type="MeshInstance3D" parent="." unique_id=386991881]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54.688454, 5.150472, 99.80415)
+mesh = SubResource("CylinderMesh_a0tk4")
+
+[node name="MeshInstance3D12" type="MeshInstance3D" parent="." unique_id=1315077495]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54.688454, 5.150472, 85.70444)
+mesh = SubResource("CylinderMesh_a0tk4")
+
+[node name="MeshInstance3D13" type="MeshInstance3D" parent="." unique_id=471234929]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54.688454, 5.150472, 71.69685)
+mesh = SubResource("CylinderMesh_a0tk4")
+
+[node name="MeshInstance3D14" type="MeshInstance3D" parent="." unique_id=1670478110]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54.688454, 5.150472, 57.597137)
+mesh = SubResource("CylinderMesh_a0tk4")
+
+[node name="MeshInstance3D15" type="MeshInstance3D" parent="." unique_id=64596553]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54.688454, 5.150472, 43.613815)
+mesh = SubResource("CylinderMesh_a0tk4")
+
+[node name="MeshInstance3D16" type="MeshInstance3D" parent="." unique_id=144798256]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54.688454, 5.150472, 29.5141)
+mesh = SubResource("CylinderMesh_a0tk4")

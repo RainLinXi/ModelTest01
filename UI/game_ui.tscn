@@ -50,7 +50,7 @@ grow_vertical = 1
 
 [node name="SpawnPoint" type="Marker2D" parent="Control" unique_id=1373362174]
 unique_name_in_owner = true
-position = Vector2(1113, 523)
+position = Vector2(1500, 523)
 
 [node name="DetectionRect" type="ColorRect" parent="Control" unique_id=1320598770]
 unique_name_in_owner = true

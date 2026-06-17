@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://ckwjr5w80oq73"]
+
+[ext_resource type="Script" uid="uid://cty8cvbuus8m3" path="res://UI/game_ui.gd" id="1_mp46i"]
+[ext_resource type="PackedScene" uid="uid://bmsv81sdqnrdw" path="res://UI/beat_ball.tscn" id="2_kfjql"]
+
+[node name="GameUi" type="CanvasLayer" unique_id=1352065337]
+script = ExtResource("1_mp46i")
+
+[node name="Control" type="Control" parent="." unique_id=1445612453]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="Control" unique_id=873893442]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Control/PanelContainer" unique_id=1869187999]
+layout_mode = 2
+
+[node name="BeatLabel" type="Label" parent="Control/PanelContainer/HBoxContainer" unique_id=2143781362]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_font_sizes/font_size = 48
+text = "Beat"
+
+[node name="BeatBall" parent="Control" unique_id=162078614 instance=ExtResource("2_kfjql")]
+layout_mode = 0
+anchors_preset = 0
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 1113.0
+offset_top = 523.0
+offset_right = 1113.0
+offset_bottom = 523.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="SpawnPoint" type="Marker2D" parent="Control" unique_id=1373362174]
+unique_name_in_owner = true
+position = Vector2(1113, 523)
+
+[node name="DetectionRect" type="ColorRect" parent="Control" unique_id=1320598770]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 0
+offset_left = 580.0
+offset_top = 523.0
+offset_right = 680.0
+offset_bottom = 623.0
+size_flags_horizontal = 6
+size_flags_vertical = 4
+color = Color(0.65125984, 0.19533607, 0.15859213, 1)
